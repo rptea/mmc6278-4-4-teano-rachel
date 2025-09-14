@@ -1,4 +1,3 @@
 -- Select all artists from the artists table
-SELECT 
-    artists.name 
-    FROM artists
+SELECT id, name
+FROM artists;
